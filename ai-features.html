@@ -8,12 +8,12 @@
 <script>(function(){if(!/(^|\.)shabnamraghavan\.com$/.test(location.hostname))return;if(navigator.doNotTrack==="1"||window.doNotTrack==="1")return;if(navigator.webdriver)return;try{if(localStorage.getItem("shab-ignore")==="1")return;}catch(e){}
 (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yt9i1njbpi");})();</script>
 <!-- link previews (LinkedIn, WhatsApp, X) -->
-<meta name="description" content="Designing the agentic experience for five AI agents at the points where pre-authorization breaks, now coming together as one pre-auth flow. Pre-auth submission time 5 to 2 minutes." />
+<meta name="description" content="Designing the agentic experience for five AI agents at the points where pre-authorization breaks, plus two after submission. Pre-auth submission time 5 to 2 minutes." />
 <link rel="canonical" href="https://www.shabnamraghavan.com/ai-features" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Shabnam Raghavan" />
 <meta property="og:title" content="AI Agents at Points of Human Friction · Shabnam Raghavan" />
-<meta property="og:description" content="Designing the agentic experience for five AI agents at the points where pre-authorization breaks, now coming together as one pre-auth flow. Pre-auth submission time 5 to 2 minutes." />
+<meta property="og:description" content="Designing the agentic experience for five AI agents at the points where pre-authorization breaks, plus two after submission. Pre-auth submission time 5 to 2 minutes." />
 <meta property="og:url" content="https://www.shabnamraghavan.com/ai-features" />
 <meta property="og:image" content="https://www.shabnamraghavan.com/images/og-share-v6.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="Shabnam Raghavan, Product Designer" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="AI Agents at Points of Human Friction · Shabnam Raghavan" />
-<meta name="twitter:description" content="Designing the agentic experience for five AI agents at the points where pre-authorization breaks, now coming together as one pre-auth flow. Pre-auth submission time 5 to 2 minutes." />
+<meta name="twitter:description" content="Designing the agentic experience for five AI agents at the points where pre-authorization breaks, plus two after submission. Pre-auth submission time 5 to 2 minutes." />
 <meta name="twitter:image" content="https://www.shabnamraghavan.com/images/og-share-v6.jpg" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -1496,7 +1496,7 @@ footer.sc-foot{background:transparent;color:#F0E6D2;padding:52px 0 34px;}
 </header>
 
 
-<div class="cs-layout"><nav class="cs-toc" aria-label="On this page"><a href="#s1"><span class="cs-tocn">01</span>The problem</a><a href="#s2"><span class="cs-tocn">02</span>The plan</a><a href="#s3"><span class="cs-tocn">03</span>AI workflows</a><a href="#s4"><span class="cs-tocn">04</span>Pre-auth flow</a><a href="#s5"><span class="cs-tocn">05</span>Post-submission</a></nav><div class="cs-main">
+<div class="cs-layout"><nav class="cs-toc" aria-label="On this page"><a href="#s1"><span class="cs-tocn">01</span>The problem</a><a href="#s2"><span class="cs-tocn">02</span>The plan</a><a href="#s3"><span class="cs-tocn">03</span>Designing for agents</a><a href="#s4"><span class="cs-tocn">04</span>AI workflows</a><a href="#s5"><span class="cs-tocn">05</span>Pre-auth flow</a><a href="#s6"><span class="cs-tocn">06</span>Post-submission</a></nav><div class="cs-main">
 <section id="s1">
   <div class="wrap">
     <h2 class="ai-h2"><span class="ai-secn">01</span>The business problem</h2>
@@ -1522,7 +1522,19 @@ footer.sc-foot{background:transparent;color:#F0E6D2;padding:52px 0 34px;}
 
 <section id="s3">
   <div class="wrap">
-    <h2 class="ai-h2"><span class="ai-secn">03</span>The AI workflows</h2>
+    <h2 class="ai-h2"><span class="ai-secn">03</span>Designing for agents</h2>
+    <h3 class="ag-h ai-sub ai-first">The agent makes. The human checks.</h3>
+    <p class="ai-src">I designed every workflow on a human-in-the-loop model. The agent becomes the maker and the human becomes the reviewer. Its job is to help staff make decisions faster, not to make decisions for them.</p>
+    <div class="ag reveal"><h3 class="ag-h">1. Automate only at points of friction.</h3><p class="ag-p">Each agent sits at a step where claims broke: failed beneficiary searches, missing diagnosis codes, missing documents and file-size rejections.</p></div>
+    <div class="ag reveal"><h3 class="ag-h">2. Go as far as the data allows, then stop.</h3><p class="ag-p">If staff upload an insurance card, the agent fills member details and stops at member search. If they upload a full docket, it continues to the pre-auth form. It always stops where a human needs to decide.</p></div>
+    <div class="ag reveal"><h3 class="ag-h">3. Make every result quick to verify.</h3><p class="ag-p">A document preview sits beside the form. Each field shows where its value came from and how confident the extraction is, so staff check the source for verification instead of retyping it.</p></div>
+    <div class="ag reveal"><h3 class="ag-h">4. The human can always override.</h3><p class="ag-p">Every AI result can be edited, and nothing is submitted without a review.</p></div>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="wrap">
+    <h2 class="ai-h2"><span class="ai-secn">04</span>The AI workflows</h2>
     <h3 class="ag-h ai-sub ai-first">To get there, we first built individual AI workflows.</h3>
     <p class="ai-src">Each one takes over one manual step in a claim. The AI reads and fills; staff check and edit.</p>
     
@@ -1549,9 +1561,9 @@ footer.sc-foot{background:transparent;color:#F0E6D2;padding:52px 0 34px;}
   </div>
 </section>
 
-<section id="s4">
+<section id="s5">
   <div class="wrap">
-    <h2 class="ai-h2"><span class="ai-secn">04</span>Intelligent Pre-Auth</h2>
+    <h2 class="ai-h2"><span class="ai-secn">05</span>Intelligent Pre-Auth</h2>
     <h3 class="ag-h ai-sub ai-first">One pre-auth flow, with every AI workflow built in.</h3>
     <p class="ai-src">The new pre-auth flow puts all of these workflows together in one flow. Users upload whatever they have, and the system picks the right workflow.</p>
     <figure class="ai-shot reveal"><img src="images/ai-preauthsnap.webp" width="2400" height="1336" loading="lazy" decoding="async" alt="The Intelligent Pre-Auth Flow: the pre-auth form filled from the uploaded documents, each field showing where it came from, ready for staff to check."></figure>
@@ -1599,9 +1611,9 @@ footer.sc-foot{background:transparent;color:#F0E6D2;padding:52px 0 34px;}
   </div>
 </section>
 
-<section id="s5">
+<section id="s6">
   <div class="wrap">
-    <h2 class="ai-h2"><span class="ai-secn">05</span>After submission</h2>
+    <h2 class="ai-h2"><span class="ai-secn">06</span>After submission</h2>
     <h3 class="ag-h ai-sub ai-first">Two more workflows for after the claim is sent.</h3>
     <div class="ag reveal"><h3 class="ag-h">QueryLens.AI</h3><p class="ai-src ag-cap">Insurer queries</p><p class="ag-p">Reads each query from the insurer, sorts it, and suggests who should answer it, so the reply stays inside IHX.</p></div>
     <div class="ag reveal"><h3 class="ag-h">SettleSense.AI</h3><p class="ai-src ag-cap">Settlement shortfalls</p><p class="ag-p">When an insurer pays less than claimed, SettleSense finds the reason and flags whether it can be disputed.</p></div>
